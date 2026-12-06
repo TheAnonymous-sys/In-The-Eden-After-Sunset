@@ -1,123 +1,65 @@
-# 日落伊甸园 In the Eden After Sunset
+# 日落伊甸园 · In the Eden After Sunset
 
-> 兼容分支：`compat-0.5.12.13`。目前为测试状态，保留上游正文与资源；请勿将静态检查视为实机验证。
-这是个为伊甸小屋以及室外添加小地图的mod。
+> 本仓库为非官方兼容性维护 Fork，并非原作者发布的新版本。目前处于测试阶段。
 
-交流群：390135062，可以在群内报告bug或者讨论mod内容
+## 原作者及上游信息
 
-<b>如果你有想写进游戏的伊甸相关剧情，可以联系我！</b>
+- 原作者：**再三棘**（[LooopSpiner](https://github.com/LooopSpiner)）
+- 原始仓库：[In-The-Eden-After-Sunset](https://github.com/LooopSpiner/In-The-Eden-After-Sunset)
+- 原作者公开的交流群：**390135062**（来自上游 README，当前群状态未经本仓库确认）
+- 兼容性维护：[TheAnonymous-sys](https://github.com/TheAnonymous-sys)
 
-## 添加内容
+原作的剧情、地图、动画与美术资源归原作者及相应贡献者所有。本 Fork 主要维护版本兼容性，不代表原作者的立场。原作介绍、历史说明及完整原作者留言见[上游 README](https://github.com/LooopSpiner/In-The-Eden-After-Sunset/blob/main/README.md)。
 
-添加了一些拓展剧情、两张地图、若干pc与伊甸互动的动画（以及奇怪的收音机）。
-<details><summary><b>展开查看图片</b></summary>
- 
-![image](https://github.com/LooopSpiner/In-The-Eden-After-Sunset/blob/main/images_in_md/1.gif)
-![image](https://github.com/LooopSpiner/In-The-Eden-After-Sunset/blob/main/images_in_md/2.png)
-</details>
+## 模组简介
 
-### 使用方法
+本模组为伊甸小屋及室外场景添加地图、互动动画、扩展剧情和收音机等内容。本 Fork 保留原作内容，重点处理新版游戏与前置框架的兼容问题。
 
-<b>请先安装前置模组[**秋枫白桦框架 5.6.2**](https://github.com/MaplebirchLeaf/SCML-DOL-maplebirchFramework/releases/tag/maplebirch-release-v5.6.2)！！！
+## 兼容环境
 
-请先安装前置模组[**秋枫白桦框架 5.6.2**](https://github.com/MaplebirchLeaf/SCML-DOL-maplebirchFramework/releases/tag/maplebirch-release-v5.6.2)！！！
+| 组件 | 目标版本 |
+| --- | --- |
+| DoL 本体 | 0.5.12.13 |
+| 中文汉化（可选） | 1.0.1a |
+| ModLoader | 2.101.1 |
+| TweeReplacer | ^1.0.0 |
+| ReplacePatcher | ^1.0.0 |
+| [秋枫白桦框架（maplebirch）](https://github.com/MaplebirchLeaf/SCML-DOL-maplebirchFramework/releases/tag/maplebirch-release-v5.6.2) | 5.6.2 |
 
-请先安装前置模组[**秋枫白桦框架 5.6.2**](https://github.com/MaplebirchLeaf/SCML-DOL-maplebirchFramework/releases/tag/maplebirch-release-v5.6.2)！！！</b>
+上述为目标测试环境，不表示已通过完整实机验证。暂不建议使用面向 DoL 0.5.13.8 的框架版本，也不建议同时加载旧简易框架。
 
-<br>
-安装顺序为：
-<b>i18n → TweeReplacer / ReplacePatcher → 秋枫白桦框架 5.6.2 → 日落伊甸园（本mod）</b>
+## 安装与测试
 
-在右侧的releases中下载模组资源。
+1. 安装对应版本的游戏及 ModLoader。
+2. 确认汉化（如需）、TweeReplacer、ReplacePatcher 和秋枫白桦框架已正确加载。
+3. 如已有旧版，请先备份存档，避免重复加载两个版本。
+4. 在本仓库 [Actions](https://github.com/TheAnonymous-sys/In-The-Eden-After-Sunset/actions) 的成功构建记录中获取测试构建（如有）；解开 Artifact 外层压缩包后，将内部 `.mod.zip` 导入 ModLoader。
 
-<br>
-注意：本人初学js，安装这个模组可能会导致一些bug，请在issues内反馈给我。
+非中文玩家不必安装中文汉化；部分新增内容可能仍为中文。
 
-原作者曾在旧版环境中测试；本兼容分支以 DoL 0.5.12.13、汉化 1.0.1a、ModLoader 2.101.1 和 maplebirch 5.6.2 为目标，尚未完成实机验证。其他模组的兼容性需要重新测试。
+## 维护记录
 
-* <b>如果有人想要下载，请将这个仓库的链接发送给他。</b>
-  * 即不要二次上传未经你修改过的mod版本<br>
+- 2026-12-06：建立 DoL 0.5.12.13 兼容性维护分支，调整失效的文本匹配规则，更新前置框架依赖并增加自动构建检查。
+- 当前状态：待实机测试。构建通过仅表示清单与文件完整性检查通过，不保证游戏运行正常。
 
-* <b>可以任意修改这个mod的代码或添加、修改贴图。</b>
-  * 例如，你可以修改这个mod的代码，在其他场景制作地图
-  * 或者修改mod原有的贴图，制作美化版本
-  * 你可以分享mod的使用截图<br>
+原作者的历史更新记录请参阅上游 README。当前仍需检查文本替换是否正确命中以及旧存档兼容性。
 
-* <b>二次修改并上传这个mod，请注明原作者（再三棘）。</b>
+## 问题反馈
 
-### 更新日志
+本 Fork 的版本适配问题请提交到[本仓库 Issues](https://github.com/TheAnonymous-sys/In-The-Eden-After-Sunset/issues)。建议提供游戏、框架和模组版本、加载顺序、复现步骤及完整报错日志。不要将本 Fork 引入的问题归因于原作者。
 
-2024/11/2 v1.0.1 模组发布！
+原作者此前记录的已知问题包括动画偶发显示错误、夜间动画蒙版不同步、旧存档贴图异常，以及部分 iOS Safari 环境中的颜色渲染问题。这些问题尚未在当前版本中逐项复核。
 
-2024/11/2 v1.0.3 修复了缩放导致人物和地图错位的bug
+## 原作者的二次修改与分发说明
 
-2024/11/16 v1.0.7 修复了当衣服染色为"primary"色的时候，报错的bug
+根据上游 README，原作者允许修改代码及添加或修改贴图、分享使用截图；二次修改并上传时须注明原作者（再三棘）。未修改的原版不应重复上传，建议直接分享上游仓库链接。具体许可请参阅仓库 [LICENSE](LICENSE) 与上游 README。
 
-### 特别感谢
+## 致谢
 
-帮助过我的modder们：
- * 苯环
- * Lyoko-Jeremie
- * 科尔
- * polyethylene（我的朋友）
- * 米谢利亚
- * 狐千月
+根据原作者的致谢名单，感谢苯环、Lyoko-Jeremie、科尔、polyethylene、米谢利亚、狐千月；感谢剧情贡献者 Arcous、英文 README 翻译者 Reibies，以及原作者提及的模组群成员和收音机内容贡献者。
 
-贡献剧情：
- * Arcous
+英文原版说明：[English README by Reibies](https://github.com/Reibies/In-The-Eden-After-Sunset/blob/main/README_EN.md)。
 
- 
-   * 以及模组群内的所有老师们！
-   * 贡献收音机passage内新歌曲和文本的玩家们！
-   * 还有正在游玩这款模组的你！
-   * 你们是最好的！^^
+## English
 
-~~支持喵~大家快来支持 由理生社 乐队喵！~~
-  
-### 目前已知bug
-
-```diff
-- 本分支改用秋枫白桦框架 5.6.2 的 Simple Frameworks 兼容接口；不建议同时加载旧简易框架。请勿混用面向 DoL 0.5.13.8 的框架版本。
-```
-有时动画会错误显示（尽力修复）
-
-夜晚时，部分动图会出现蒙版和动画本体不同步的情况（白边，这个问题似乎不能修复）
-
-老存档可能会出现伊甸受伤贴图错误显示的问题，如果在安装mod前经历过伊甸受伤事件，用言灵 [[救一下啊|$passage][$eden_hurt = 1]] 补救，或点击进入小屋，会自动给这个变量赋值以修复bug
-
-使用safari浏览器且为ios高版本的时候，人物的发色、衣服颜色渲染将出现错误，修不来
-
-4.0等老版本不推荐使用，会出现很多兼容性问题，如果你执意要用4.0的游戏版本运行这个mod，需要把twee文件中关于weather的判别语句全部删除。
-<details><summary><b>代码示例</b></summary>
- <br>
- 查找eden_indoor_map.twee文件中的以下代码，并把他们删除（一共四处，全部删除）
- 
- ```diff
-&& Weather.dayState == "night" && (Weather.precipitation == "rain" || Weather.name == "thunderStorm") && V.weekly.edenStory)
- ```
-<br>
-查找eden_cabin_map.twee文件中的以下代码，并把他们删除（从图1框选的部分一直到图2全部删除，不要动其他部分）
-
-![image](https://github.com/LooopSpiner/In-The-Eden-After-Sunset/blob/main/images_in_md/4.png)
-![image](https://github.com/LooopSpiner/In-The-Eden-After-Sunset/blob/main/images_in_md/3.png)
-<br>
-<b>警告：如果你在游玩4.0版本的游戏，且不愿意更新版本，请按照上文修改代码，不要删除额外的代码！这样做可能会导致人物错误显示和室外天气特效被删除，请知晓你在做什么。</b>
-</details>
-
-# ENG VERSHION
-
-Thanks to Reibies for helping me translate the English readme <3
-
-In particular, non-Chinese users do not need to install the i18n mod (this mod is used to translate dol's in-game text into Chinese), the pinned maplebirch framework and the other dependencies are still required.
-
-[**English README**](https://github.com/Reibies/In-The-Eden-After-Sunset/blob/main/README_EN.md)
-
-<br><br>
-**This is the original readme**
-
-This is a mod loaded using ModLoader that depends on maplebirch 5.6.2 and uses its Simple Frameworks compatibility API. 
-
-If you wish to use this mod, please install [**maplebirch 5.6.2**](https://github.com/MaplebirchLeaf/SCML-DOL-maplebirchFramework/releases/tag/maplebirch-release-v5.6.2) first. 
-
-<br>
-<b>Note that if you install this mod, your game may display some newly added passages in Chinese, or some compatibility issues may arise. Please decide for yourself whether to install it.</b>
+This is an unofficial compatibility-maintenance fork of In the Eden After Sunset by 再三棘 (LooopSpiner). The target environment is DoL 0.5.12.13, ModLoader 2.101.1, and maplebirch 5.6.2, with TweeReplacer and ReplacePatcher 1.x. Chinese localization is optional. Runtime compatibility remains unverified. Please report fork-specific issues here; see the upstream repository for original credits, permissions, and documentation.
