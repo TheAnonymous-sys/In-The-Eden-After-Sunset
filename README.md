@@ -18,7 +18,7 @@
 | ReplacePatcher | ^1.0.0 |
 | [秋枫白桦（maplebirch）](https://github.com/MaplebirchLeaf/SCML-DOL-maplebirchFramework/releases/tag/maplebirch-release-v5.6.2) | 5.6.2 |
 
-当前为兼容性测试版。使用秋枫白桦替代旧简易框架，无需同时安装两者。
+当前为 1.0.9+compat.1 兼容性测试版，构建以原作者 v1.0.9 Release 附件为基准（源码树仍为旧版）。使用秋枫白桦替代旧简易框架，无需同时安装两者。
 
 ## 安装
 
@@ -26,7 +26,7 @@
 
 ## 更新日志
 
-- 2026-12-06：调整 DoL 0.5.12.13 文本匹配规则，迁移秋枫白桦框架，添加自动打包工作流。
+- 2026-12-06：切换至原作者 v1.0.9 发行附件作为构建基准，更新两处匹配规则及秋枫白桦依赖。
 
 欢迎在 [Issues](https://github.com/TheAnonymous-sys/In-The-Eden-After-Sunset/issues) 反馈问题，附上游戏版本、模组列表及报错日志。
 
