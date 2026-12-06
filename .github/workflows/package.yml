@@ -1,0 +1,65 @@
+name: Validate and package mod
+
+on:
+  push:
+    branches:
+      - compat-0.5.12.13
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate manifest and build ZIP
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path, PurePosixPath
+          from zipfile import ZipFile, ZIP_DEFLATED
+
+          root = Path.cwd()
+          manifest = json.loads((root / "boot.json").read_text(encoding="utf-8-sig"))
+          paths = {"boot.json"}
+          for key, values in manifest.items():
+              if key.endswith("FileList") or key.startswith("scriptFileList_") or key == "additionFile":
+                  if not isinstance(values, list):
+                      raise ValueError(f"{key} must be an array")
+                  for name in values:
+                      if not isinstance(name, str):
+                          raise ValueError(f"Invalid path in {key}")
+                      p = PurePosixPath(name)
+                      if p.is_absolute() or ".." in p.parts or "\\" in name:
+                          raise ValueError(f"Unsafe path: {name}")
+                      file = root / name
+                      if not file.is_file() or not file.resolve().is_relative_to(root):
+                          raise FileNotFoundError(name)
+                      paths.add(name)
+          deps = {d["modName"]: d["version"] for d in manifest.get("dependenceInfo", [])}
+          if deps.get("maplebirch") != "5.6.2" or "Simple Frameworks" in deps:
+              raise ValueError("Unexpected framework dependency")
+          for name in ("LICENSE", "README.md"):
+              if (root / name).is_file():
+                  paths.add(name)
+          out = root / "dist"
+          out.mkdir(exist_ok=True)
+          dest = out / "InTheEdenAfterSunset-compat-0.5.12.13.mod.zip"
+          with ZipFile(dest, "w", ZIP_DEFLATED, compresslevel=6) as z:
+              for name in sorted(paths):
+                  z.write(root / name, name)
+          with ZipFile(dest) as z:
+              assert z.testzip() is None
+              assert set(z.namelist()) == paths
+          print(f"Manifest and archive validated: {len(paths)} files")
+          print("Static checks only; game runtime compatibility is not verified.")
+          PY
+      - name: Upload test artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: compatibility-test-build
+          path: dist/*.mod.zip
+          if-no-files-found: error
