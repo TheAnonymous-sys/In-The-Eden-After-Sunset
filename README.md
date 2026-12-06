@@ -1,4 +1,6 @@
 # 日落伊甸园 In the Eden After Sunset
+
+> 兼容分支：`compat-0.5.12.13`。目前为测试状态，保留上游正文与资源；请勿将静态检查视为实机验证。
 这是个为伊甸小屋以及室外添加小地图的mod。
 
 交流群：390135062，可以在群内报告bug或者讨论mod内容
@@ -16,22 +18,22 @@
 
 ### 使用方法
 
-<b>请先安装前置模组[**简易框架**](https://github.com/emicoto/SCMLSimpleFramework/issues/4)！！！
+<b>请先安装前置模组[**秋枫白桦框架 5.6.2**](https://github.com/MaplebirchLeaf/SCML-DOL-maplebirchFramework/releases/tag/maplebirch-release-v5.6.2)！！！
 
-请先安装前置模组[**简易框架**](https://github.com/emicoto/SCMLSimpleFramework/issues/4)！！！
+请先安装前置模组[**秋枫白桦框架 5.6.2**](https://github.com/MaplebirchLeaf/SCML-DOL-maplebirchFramework/releases/tag/maplebirch-release-v5.6.2)！！！
 
-请先安装前置模组[**简易框架**](https://github.com/emicoto/SCMLSimpleFramework/issues/4)！！！</b>
+请先安装前置模组[**秋枫白桦框架 5.6.2**](https://github.com/MaplebirchLeaf/SCML-DOL-maplebirchFramework/releases/tag/maplebirch-release-v5.6.2)！！！</b>
 
 <br>
 安装顺序为：
-<b>i18n → 简易框架 → 日落伊甸园（本mod）</b>
+<b>i18n → TweeReplacer / ReplacePatcher → 秋枫白桦框架 5.6.2 → 日落伊甸园（本mod）</b>
 
 在右侧的releases中下载模组资源。
 
 <br>
 注意：本人初学js，安装这个模组可能会导致一些bug，请在issues内反馈给我。
 
-可能不兼容老版本，5.4.9经过测试可以正常游玩，已知美发沙龙和自定义发色mod可以正常兼容。
+原作者曾在旧版环境中测试；本兼容分支以 DoL 0.5.12.13、汉化 1.0.1a、ModLoader 2.101.1 和 maplebirch 5.6.2 为目标，尚未完成实机验证。其他模组的兼容性需要重新测试。
 
 * <b>如果有人想要下载，请将这个仓库的链接发送给他。</b>
   * 即不要二次上传未经你修改过的mod版本<br>
@@ -75,7 +77,7 @@
 ### 目前已知bug
 
 ```diff
-- 使用旧版本简易框架会报错，请把简易框架更新至简易框架仓库issue#4提供的修复版。
+- 本分支改用秋枫白桦框架 5.6.2 的 Simple Frameworks 兼容接口；不建议同时加载旧简易框架。请勿混用面向 DoL 0.5.13.8 的框架版本。
 ```
 有时动画会错误显示（尽力修复）
 
@@ -106,16 +108,16 @@
 
 Thanks to Reibies for helping me translate the English readme <3
 
-In particular, non-Chinese users do not need to install the i18n mod (this mod is used to translate dol's in-game text into Chinese), only the simple framework as the front mod.
+In particular, non-Chinese users do not need to install the i18n mod (this mod is used to translate dol's in-game text into Chinese), the pinned maplebirch framework and the other dependencies are still required.
 
 [**English README**](https://github.com/Reibies/In-The-Eden-After-Sunset/blob/main/README_EN.md)
 
 <br><br>
 **This is the original readme**
 
-This is a mod loaded using ModLoader that depends on the Simple Frameworks mod. 
+This is a mod loaded using ModLoader that depends on maplebirch 5.6.2 and uses its Simple Frameworks compatibility API. 
 
-If you wish to use this mod, please install [**Simple Frameworks**](https://github.com/emicoto/DOLMods/) first. 
+If you wish to use this mod, please install [**maplebirch 5.6.2**](https://github.com/MaplebirchLeaf/SCML-DOL-maplebirchFramework/releases/tag/maplebirch-release-v5.6.2) first. 
 
 <br>
 <b>Note that if you install this mod, your game may display some newly added passages in Chinese, or some compatibility issues may arise. Please decide for yourself whether to install it.</b>
