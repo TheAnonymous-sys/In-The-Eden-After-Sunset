@@ -12,17 +12,21 @@
 | 组件 | 版本 |
 | --- | --- |
 | DoL | 0.5.12.13 |
-| 中文汉化（可选） | 1.0.1a |
+| 中文汉化（已测试） | 1.0.1a |
 | ModLoader | 2.101.1 |
 | TweeReplacer | ^1.0.0 |
 | ReplacePatcher | ^1.0.0 |
 | [秋枫白桦（maplebirch）](https://github.com/MaplebirchLeaf/SCML-DOL-maplebirchFramework/releases/tag/maplebirch-release-v5.6.2) | 5.6.2 |
 
-当前为 1.0.9+compat.1 兼容性测试版，构建以原作者 v1.0.9 Release 附件为基准（源码树仍为旧版）。使用秋枫白桦替代旧简易框架，无需同时安装两者。
+当前兼容版本为 **1.0.9+compat.1**，已通过 Android 实机初步验证，构建以原作者 v1.0.9 Release 附件为基准（源码树仍为旧版）。使用秋枫白桦替代旧简易框架，无需同时安装两者。
 
 ## 安装
 
 在 [Actions](https://github.com/TheAnonymous-sys/In-The-Eden-After-Sunset/actions) 下载成功构建的 Artifact，解开外层压缩包，将内部 `.mod.zip` 导入 ModLoader。先加载前置，再加载本模组；更新前建议备份存档。
+
+## 实机验证
+
+2026-12-06：在上述 Android 游戏环境中，模组加载无报错，旧存档可正常读取，此前报错的存档未复现异常。尚未逐项测试全部功能。
 
 ## 更新日志
 
